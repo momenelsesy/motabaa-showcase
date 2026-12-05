@@ -4,6 +4,8 @@ A management platform for Arabic tutoring centres: who came to class, what they 
 
 The source is private because this is a commercial product. Screenshots, a walkthrough and a live demo can be arranged on request.
 
+![Motaba'a: teacher-app screens above parent-app screens](screenshots/motabaa-poster.jpg)
+
 ## What it is
 
 - **Teacher / centre app**: the centre's daily work. Sessions, attendance, student records, fees, grades, notifications and reports.
@@ -22,10 +24,12 @@ The source is private because this is a commercial product. Screenshots, a walkt
 
 ## Screens
 
-- Teacher app: the day's sessions, a student roster, and the attendance sheet.
-- QR attendance: the teacher shows a code, the student scans in at the door.
-- Student profile: attendance history, grades and payments on one page.
-- Parent app: the same student seen by the parent, with notifications and a chat with the teacher.
+| | |
+| --- | --- |
+| ![Teacher dashboard](screenshots/teacher-dashboard.jpg) | ![QR attendance](screenshots/qr-attendance.jpg) |
+| Teacher dashboard | QR attendance |
+| ![Student profile](screenshots/student-profile.jpg) | |
+| Student profile with attendance, grades and payments | |
 
 ## Architecture
 
