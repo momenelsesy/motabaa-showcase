@@ -2,7 +2,7 @@
 
 A management platform for Arabic tutoring centres: who came to class, what they were graded, what they owe, and what their parents need to know. Two Flutter apps and a web version on one Firebase backend, written in Arabic.
 
-The source is private because this is a commercial product. Screenshots, a walkthrough and a live demo can be arranged on request.
+The source is private because this is a commercial product. Screenshots and a walkthrough can be shared on request.
 
 ![Motaba'a: teacher-app screens above parent-app screens](screenshots/2-motabaa-poster.jpg)
 
@@ -45,7 +45,7 @@ Flutter, Dart, Firebase Authentication, Cloud Firestore, Cloud Functions, Cloud 
 
 ## Status
 
-Commercial product, in use by paying tutoring centres. Source is private; a walkthrough and a demo can be arranged on request.
+Commercial product, in use by paying tutoring centres. Source is private; a walkthrough can be shared on request.
 
 ## Contact
 
