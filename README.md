@@ -4,7 +4,7 @@ A management platform for Arabic tutoring centres: who came to class, what they 
 
 The source is private because this is a commercial product. Screenshots, a walkthrough and a live demo can be arranged on request.
 
-![Motaba'a: teacher-app screens above parent-app screens](screenshots/motabaa-poster.jpg)
+![Motaba'a: teacher-app screens above parent-app screens](screenshots/2-motabaa-poster.jpg)
 
 ## What it is
 
@@ -26,9 +26,9 @@ The source is private because this is a commercial product. Screenshots, a walkt
 
 | | |
 | --- | --- |
-| ![Teacher dashboard](screenshots/teacher-dashboard.jpg) | ![QR attendance](screenshots/qr-attendance.jpg) |
+| ![Teacher dashboard](screenshots/1-teacher-dashboard.jpg) | ![QR attendance](screenshots/3-qr-attendance.jpg) |
 | Teacher dashboard | QR attendance |
-| ![Student profile](screenshots/student-profile.jpg) | |
+| ![Student profile](screenshots/4-student-profile.jpg) | |
 | Student profile with attendance, grades and payments | |
 
 ## Architecture
