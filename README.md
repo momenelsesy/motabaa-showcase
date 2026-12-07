@@ -4,7 +4,7 @@ A management platform for Arabic tutoring centres: who came to class, what they 
 
 The source is private because this is a commercial product. Screenshots and a walkthrough can be shared on request.
 
-![Motaba'a: teacher-app screens above parent-app screens](screenshots/2-motabaa-poster.jpg)
+The same screens are live on the portfolio: **https://momenelsesy.github.io/**
 
 ## What it is
 
@@ -24,12 +24,17 @@ The source is private because this is a commercial product. Screenshots and a wa
 
 ## Screens
 
-| | |
-| --- | --- |
-| ![Teacher dashboard](screenshots/1-teacher-dashboard.jpg) | ![QR attendance](screenshots/3-qr-attendance.jpg) |
-| Teacher dashboard | QR attendance |
-| ![Student profile](screenshots/4-student-profile.jpg) | |
-| Student profile with attendance, grades and payments | |
+Fifteen screens, teacher app first and the parent app last. They are in Arabic, as the centres use them.
+
+| | | |
+| --- | --- | --- |
+| <img src="screenshots/18-01-login.jpg" width="210" alt="Login"><br><sub>Login, with the 14-day free trial</sub> | <img src="screenshots/3-02-dashboard-light.jpg" width="210" alt="Dashboard"><br><sub>Dashboard: today's sessions, attendance and fees</sub> | <img src="screenshots/4-03-dashboard-dark.jpg" width="210" alt="Dashboard in dark mode"><br><sub>The same dashboard in dark mode</sub> |
+| <img src="screenshots/1-04-qr-scanner.jpg" width="210" alt="QR check-in"><br><sub>QR check-in: scanning a student's code</sub> | <img src="screenshots/7-05-hall-qr-modal.jpg" width="210" alt="Classroom QR"><br><sub>The session QR shown on the classroom screen</sub> | <img src="screenshots/8-06-expenses-monthly-subscription.jpg" width="210" alt="Monthly subscriptions"><br><sub>Monthly subscriptions: paid, partly paid and late</sub> |
+| <img src="screenshots/9-07-expenses-notes-handouts.jpg" width="210" alt="Notes and handouts"><br><sub>Notes and handouts: who bought and who paid</sub> | <img src="screenshots/11-09-assignments.jpg" width="210" alt="Assignments"><br><sub>Assignments and recitation for each session</sub> | <img src="screenshots/14-12-grades.jpg" width="210" alt="Grades"><br><sub>Grades: every test score and the overall average</sub> |
+| <img src="screenshots/15-13-expenses-log-detail.jpg" width="210" alt="Student fees"><br><sub>One student's handouts and monthly payments</sub> | <img src="screenshots/10-08-parent-chat.jpg" width="210" alt="Parent chat"><br><sub>Direct chat with a parent, with quick replies</sub> | <img src="screenshots/16-14-notifications.jpg" width="210" alt="Notifications"><br><sub>Notifications a parent gets when a payment is recorded</sub> |
+| <img src="screenshots/12-10-children-followup-light.jpg" width="210" alt="Parent dashboard"><br><sub>Parent app: each child's attendance, marks and fees</sub> | <img src="screenshots/13-11-children-followup-dark.jpg" width="210" alt="Parent dashboard in dark mode"><br><sub>The parent dashboard in dark mode</sub> | <img src="screenshots/17-15-about-app.jpg" width="210" alt="About"><br><sub>About the app and the developer</sub> |
+
+<img src="screenshots/6-00-all-screens-grid.jpg" width="360" alt="All fifteen screens on one sheet">
 
 ## Architecture
 
